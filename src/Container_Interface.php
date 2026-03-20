@@ -1,13 +1,12 @@
 <?php
 
-declare(strict_types=1);
-
+declare (strict_types=1);
 namespace Psr\Container;
 
 /**
  * Describes the interface of a container that exposes methods to read its entries.
  */
-interface ContainerInterface
+interface Container_Interface
 {
     /**
      * Finds an entry of the container by its identifier and returns it.
@@ -20,7 +19,6 @@ interface ContainerInterface
      * @return mixed Entry.
      */
     public function get(string $id);
-
     /**
      * Returns true if the container can return an entry for the given identifier.
      * Returns false otherwise.
