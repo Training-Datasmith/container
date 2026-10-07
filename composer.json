@@ -22,6 +22,17 @@
             "Psr\\Container\\": "src/"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr\\Container\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "scripts": {
+        "test": "phpunit --order-by=random"
+    },
     "extra": {
         "branch-alias": {
             "dev-master": "2.0.x-dev"
